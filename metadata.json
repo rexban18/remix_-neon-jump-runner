@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Neon Jump Runner",
+  "description": "A precision-based 2D platformer where players navigate a square through challenging neon obstacles and high-speed geometric levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
